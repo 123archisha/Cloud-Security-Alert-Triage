@@ -1,0 +1,50 @@
+# Cloud-Security-Alert-Triage
+Problem statement and user persona for a Cloud Security Alert Triage Workflow.
+
+1. Problem Statement: Alert Triage Workflow
+Cloud environments generate numerous security alerts from monitoring tools, making it difficult for security engineers to identify genuine threats and distinguish them from false positives. Investigating alerts manually can be time-consuming and may delay responses to critical security incidents.
+The goal is to design an Alert Triage Workflow that helps security engineers efficiently investigate, prioritize, and resolve cloud security alerts by providing relevant alert details, risk severity, investigation steps, and recommended remediation actions.
+The workflow should enable engineers to quickly identify potential threats, understand their impact, take appropriate action, and document the resolution to reduce security risks.
+
+
+2. User Persona: Security Engineer
+Persona: Cloud Security Engineer
+Role: Responsible for monitoring, investigating, and responding to security threats across cloud infrastructure.
+Goals:
+- Quickly identify genuine security threats.
+- Prioritize alerts based on severity and business impact.
+- Investigate suspicious activities and identify root causes.
+- Resolve security incidents with minimal impact on business operations.
+- Maintain proper documentation and compliance records.
+Pain Points:
+- High volume of security alerts and notification fatigue.
+- Difficulty distinguishing false positives from genuine threats.
+- Switching between multiple security monitoring tools.
+- Time-consuming manual investigation.
+- Lack of clear remediation recommendations.
+
+
+3. Understanding of the User's Workflow
+A typical security engineer would follow these steps:
+   Receive Alert
+     Receive a cloud security alert, such as suspicious login activity or unauthorized access.
+   Analyze Alert
+     Review alert details, affected cloud resources, timestamps, source IP, and activity logs.
+   Assess Risk
+     Determine severity (Critical, High, Medium, or Low) and evaluate the potential business impact.
+   Investigate
+     Examine logs, user activity, access permissions, and related security events to identify the root cause.
+   Take Action
+      Block suspicious access, revoke compromised credentials, isolate affected resources, or mark the alert as a false positive.
+   Resolve and Document
+       Close the alert after verification and record the investigation findings and remediation steps.
+
+
+4. Expected Outcome
+The proposed workflow should help security engineers reduce investigation time, prioritize critical threats, minimize false positives, and ensure faster and more effective incident resolution.
+
+
+
+
+
+
