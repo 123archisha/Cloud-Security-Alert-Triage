@@ -1,0 +1,51 @@
+# Alert Triage Workflow – Product Proposal
+
+## 1. Problem Statement
+Cloud security teams receive a large volume of alerts from different cloud resources. Identifying genuine threats among false positives is time-consuming and can delay incident response. Security engineers need a centralized platform to investigate alerts, assess risks, and take appropriate actions efficiently.
+
+## 2. Proposed Features
+
+The proposed solution is a centralized Alert Triage Dashboard designed to help cloud security engineers manage alerts from detection to resolution.
+
+**A. Alert Dashboard**
+- Display all open, critical, high, and resolved alerts.
+- Provide an alert table with severity, alert name, affected resource, detection time, and status.
+- Enable filtering and prioritization based on severity and status.
+- Highlight critical alerts for immediate attention.
+
+**B. Alert Investigation**
+- Display detailed alert information, including source IP, affected resource, cloud environment, and timestamps.
+- Provide an activity timeline and relevant security evidence.
+- Show risk indicators to help engineers assess the potential impact.
+- Allow engineers to mark alerts as false positives, escalate incidents, or proceed with remediation.
+
+**C. Alert Resolution**
+- Provide recommended remediation steps, such as revoking active sessions or blocking suspicious IP addresses.
+- Include a verification checklist to confirm that remediation was successful.
+- Allow engineers to document investigation notes and resolution details.
+- Provide options to execute approved actions and close resolved alerts.
+
+## 3. Feature Prioritization
+
+Features are prioritized based on user impact, security risk, and implementation effort.
+
+| Priority | Features | Reason |
+|---|---|---|
+| P0 – Must Have | Alert dashboard, severity indicators, alert details, investigation workflow, resolution tracking | Essential for end-to-end alert management |
+| P1 – Should Have | Activity timeline, risk assessment, remediation recommendations, verification checklist | Improves investigation quality and response efficiency |
+| P2 – Future Scope | Automated threat detection, AI-based alert prioritization, integration with SIEM/SOAR tools, advanced analytics | Reduces manual effort and supports scalability |
+
+## 4. Success Metrics
+
+The success of the solution will be measured using the following KPIs:
+
+- **Mean Time to Investigate (MTTI):** Reduce the average time taken to investigate an alert.
+- **Mean Time to Resolve (MTTR):** Reduce the time between alert detection and resolution.
+- **False Positive Rate:** Reduce the percentage of alerts incorrectly identified as threats.
+- **Critical Alert Response Time:** Improve the speed at which critical alerts are acknowledged and investigated.
+- **Resolution Rate:** Increase the percentage of alerts successfully resolved within the defined SLA.
+- **User Efficiency:** Reduce the number of manual steps required to investigate and resolve an alert.
+
+## 5. Expected Outcome
+
+The proposed workflow aims to reduce alert fatigue, improve threat visibility, and help security engineers make faster, more informed decisions. By bringing alert monitoring, investigation, and resolution into one platform, the solution can improve operational efficiency and strengthen cloud security incident response.
